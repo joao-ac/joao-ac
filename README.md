@@ -1,71 +1,67 @@
-English:
+<div align="center">
 
-Hello, I'm João Antonio!
+# João Antonio Correia
 
-  - Student of Analysis and Systems Development
-  - Passionate about technology, coding, and continuous learning.
-  - Actively building skills in Python, Java, JavaScript, MySQL, and AWS services.
+**Software Engineer — AI & Process Automation (LLMs, MCP) · React, TypeScript, Python & Node.js**
 
-____________________________________________________________________________________________
-About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joao-ac1406/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joao.ac1406@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-09090B?style=for-the-badge&logo=vercel&logoColor=white)](https://joao-ac.github.io/)
+[![English](https://img.shields.io/badge/English-C2%20Proficient%20(81%2F100)-10B981?style=for-the-badge)](https://www.linkedin.com/in/joao-ac1406/)
 
-  - Focused on building robust backend solutions with Python.
-  - Currently learning more about Web Development and Java through online courses.
-  - Developing a To-Do List application using Flask and SQLite to sharpen my backend skills.
-  - Interested in AI and data manipulation, with hands-on experience in using Python for data extraction and preparation.
+*Brazil (Remote, UTC-3) · Systems Analysis & Development Graduate (UNINTER)*
 
-____________________________________________________________________________________________
-Technologies & Tools
+</div>
 
-  - Backend: Java, Spring Boot, Python
-  - Frontend: React, Next.js, TypeScript
-  - DevOps & Infrastructure: Docker, Bash
-  - Databases: SQL, MySQL, PostgreSQL
-  - Tools & Others: Git, GitHub, Network, Agile Methodologies
+---
 
-____________________________________________________________________________________________
-Contact me
-  - LinkedIn: [João Antonio Correia](https://www.linkedin.com/in/joao-ac1406/)
-  - Email: joao.ac1406@gmail.com
-  - Feel free to reach out to me via LinkedIn or check out my projects on GitHub!
+### About Me
 
-____________________________________________________________________________________________
+Software Engineer building **full-stack web applications**, **interactive DataViz platforms**, and **AI-driven process automation workflows**.
 
+- **AI & Agentic Workflows:** Architected and rolled out AI-driven engineering workflows at **Cluster** using **Claude Code, custom Skills, and MCP (Model Context Protocol) servers** connected to internal databases and tooling — **cutting project delivery time by 50%**.
+- **Full-Stack & DataViz:** Building scalable **React & TypeScript** web applications integrated with **REST APIs** and **Qlik Sense** for high-volume public-sector analytics.
+- **Process Automation & Systems:** Built **Python** automation tools, cross-department integrations, internal web portals, and a real-time **C++ (Arduino) + MySQL** monitoring system at **GRPCOM**.
+- **Languages:** Portuguese (Native) · English (**C2 Proficient**, EF SET 81/100) · Spanish (Basic).
 
-Português:
+---
 
-Olá, eu sou o João Antonio!
+### Core Stack
 
-  - Estudante de Análise e Desenvolvimento de Sistemas
-  - Apaixonado por tecnologia, programação e aprendizado contínuo.
-  - Desenvolvendo habilidades em Python, Java, JavaScript, MySQL e serviços AWS.
+| Area | Technologies |
+| :--- | :--- |
+| **AI, LLMs & Automation** | Claude Code, Model Context Protocol (MCP), Custom Skills, Agentic Workflows, Python & Bash Automation |
+| **Frontend & DataViz** | React, TypeScript, Next.js, JavaScript (ES6+), Tailwind CSS, Qlik Sense, ECharts, Looker / LookML, Figma |
+| **Backend & Data** | Python, Node.js, REST APIs, SQL (MySQL, PostgreSQL), Java / Spring Boot |
+| **Infrastructure & Tooling** | Docker, Git & GitHub, Linux / Bash, C++ (Arduino) |
 
-____________________________________________________________________________________________
-Sobre Mim
+---
 
-  - Focado em construir soluções robustas de backend com Python.
-  - Atualmente estudando mais sobre Desenvolvimento Web e Java através de cursos online.
-  - Desenvolvendo uma aplicação de lista de tarefas usando Flask e SQLite para aprimorar minhas habilidades de backend.
-  - Interessado em IA e manipulação de dados, com experiência prática em usar Python para extração e preparação de dados.
+### Featured Projects
 
-____________________________________________________________________________________________
-Tecnologias & Ferramentas
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Analytics Overview Dashboard** | Responsive interactive analytics dashboard with multi-select filters, period comparison charts, and resolution breakdowns. | `React 19` `TypeScript` `Tailwind CSS` `ECharts` `Radix UI` | [Live Demo](https://frontend-cluster-teste-joaoac.vercel.app) · [Code](https://github.com/joao-ac/frontend-cluster-teste-joaoac) |
+| **YouTube Shorts AI Summarizer** | Web app that transcribes and summarizes YouTube Shorts using NLP transformer models. | `React` `Vite` `Node.js` `Express` `Transformers` | [Code](https://github.com/joao-ac/NLW-ai) |
+| **Distributed Data Pipeline** | Containerized Apache Spark & HDFS cluster setup for large-scale data analysis and transformations. | `Python` `Apache Spark` `Hadoop` `Docker` | [Code](https://github.com/joao-ac/trabalho-spark) |
+| **SGHSS Healthcare REST API** | Role-based hospital management API with JWT authentication, RBAC, and OpenAPI/Swagger documentation. | `Java 21` `Spring Boot 3` `Spring Security` `JWT` | [Code](https://github.com/joao-ac/sghss-backend) |
+| **Crypto Wallet Manager API** | Multi-wallet crypto transaction & automated balance calculation API with PostgreSQL and Swagger docs. | `Java 21` `Spring Boot` `PostgreSQL` `OpenAPI` | [Code](https://github.com/joao-ac/Crypto-Wallet-Manager-API) |
 
-  - Backend: Java, Spring Boot, Python.
-  - Frontend: React, Next.js, TypeScript
-  - DevOps e Infraestrutura: Docker, Bash.
-  - Banco de Dados: SQL, MySQL, PostgreSQL
-  - Ferramentas e Outros: Git, GitHub, Redes, Metodologias Ágeis.
+---
 
+<details>
+<summary><strong>🇧🇷 Versão em Português</strong></summary>
 
-____________________________________________________________________________________________
-Entre em contato
+<br>
 
-  - LinkedIn: [João Antonio Correia](https://www.linkedin.com/in/joao-ac1406/)
-  - Email: joao.ac1406@gmail.com
-  - Fique à vontade para entrar em contato comigo pelo LinkedIn ou conferir meus projetos no GitHub!
-    
-<!---
-joao-ac/joao-ac is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**João Antonio Correia — Software Engineer**
+
+Desenvolvedor focado em **aplicações web full-stack (React, TypeScript, Python e Node.js)**, **DataViz (Qlik Sense)** e **automação de processos com IA / fluxos agênticos (Claude Code e servidores MCP)**.
+
+- **Cluster (Atual):** Desenvolvimento de portais públicos interativos em **React/TypeScript** integrados ao **Qlik Sense** e implementação de fluxos agênticos com **Claude Code, Skills customizadas e servidores MCP** — **reduzindo o tempo de entrega de projetos em 50%**.
+- **GRPCOM (2023 – 2025):** Criação de ferramentas de automação em **Python**, integrações entre áreas (TI, jornalismo e comercial/publicidade), portais web internos em **JavaScript** e sistema de monitoramento em tempo real com **C++ (Arduino) + MySQL**.
+- **Formação & Idiomas:** Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER) · Técnico em Eletrônica (CEEP) · Inglês **C2 Proficiente (EF SET 81/100)**.
+
+📫 **Contato:** [LinkedIn](https://www.linkedin.com/in/joao-ac1406/) · [joao.ac1406@gmail.com](mailto:joao.ac1406@gmail.com)
+
+</details>
