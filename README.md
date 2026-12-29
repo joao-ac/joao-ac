@@ -19,7 +19,7 @@
 
 Software Engineer building **full-stack web applications**, **interactive DataViz platforms**, and **AI-driven process automation workflows**.
 
-- **AI & Agentic Workflows:** Architected and rolled out AI-driven engineering workflows at **Cluster** using **Claude Code, custom Skills, and MCP (Model Context Protocol) servers** connected to internal databases and tooling — **cutting project delivery time by 50%**.
+- **AI & Agentic Workflows:** Architected and rolled out AI-driven engineering workflows at **Cluster** using **Claude Code, custom Skills, and MCP (Model Context Protocol) servers** connected to internal databases and tooling — **accelerating feature delivery and eliminating repetitive setup**.
 - **Full-Stack & DataViz:** Building scalable **React & TypeScript** web applications integrated with **REST APIs** and **Qlik Sense** for high-volume public-sector analytics.
 - **Process Automation & Systems:** Built **Python** automation tools, cross-department integrations, internal web portals, and a real-time **C++ (Arduino) + MySQL** monitoring system at **GRPCOM**.
 - **Languages:** Portuguese (Native) · English (**C2 Proficient**, EF SET 81/100) · Spanish (Basic).
@@ -58,7 +58,7 @@ Software Engineer building **full-stack web applications**, **interactive DataVi
 
 Desenvolvedor focado em **aplicações web full-stack (React, TypeScript, Python e Node.js)**, **DataViz (Qlik Sense)** e **automação de processos com IA / fluxos agênticos (Claude Code e servidores MCP)**.
 
-- **Cluster (Atual):** Desenvolvimento de portais públicos interativos em **React/TypeScript** integrados ao **Qlik Sense** e implementação de fluxos agênticos com **Claude Code, Skills customizadas e servidores MCP** — **reduzindo o tempo de entrega de projetos em 50%**.
+- **Cluster (Atual):** Desenvolvimento de portais públicos interativos em **React/TypeScript** integrados ao **Qlik Sense** e implementação de fluxos agênticos com **Claude Code, Skills customizadas e servidores MCP** — **acelerando entregas e eliminando tarefas repetitivas**.
 - **GRPCOM (2023 – 2025):** Criação de ferramentas de automação em **Python**, integrações entre áreas (TI, jornalismo e comercial/publicidade), portais web internos em **JavaScript** e sistema de monitoramento em tempo real com **C++ (Arduino) + MySQL**.
 - **Formação & Idiomas:** Tecnólogo em Análise e Desenvolvimento de Sistemas (UNINTER) · Técnico em Eletrônica (CEEP) · Inglês **C2 Proficiente (EF SET 81/100)**.
 
